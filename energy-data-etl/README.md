@@ -5,8 +5,3 @@ A beginner-friendly, production-structured Python + PostgreSQL ETL pipeline coll
 2. **National Weather Service (NWS) API** — Surface weather observations (`api.weather.gov`).
 3. **USGS Water Data OGC API** — River streamflow and water-level measurements (`api.waterdata.usgs.gov/ogcapi/v1/`).
 
-## Phase 1 Scope
-- Project architecture & verified API selection
-- Clean `src/energy_etl/` project structure
-- PostgreSQL raw, clean, and watermark schema (`sql/`)
-- Python virtual environment, PostgreSQL database setup, and DB connection check
